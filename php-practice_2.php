@@ -46,13 +46,10 @@ class Student
     }
 
     public function attend($subject)
-{
-    echo $this->studentName . 'は' . $subject . 'の授業に参加しました。学籍番号：' . $this->studentId . PHP_EOL;
+    {
+        echo $this->studentName . 'は' . $subject . 'の授業に参加しました。学籍番号：' . $this->studentId . PHP_EOL;
+    }
 }
-}
-$yamada = new Student(120, '山田');
-echo '学籍番号' . $yamada->studentId . '番の生徒は' . $yamada->studentName . 'です。' . PHP_EOL;
-
 // Q4 オブジェクト-2
 $yamada->attend('PHP');
 
