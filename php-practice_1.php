@@ -14,14 +14,11 @@ echo '現在時刻は、' . date('Y年m月d日 H時i分s秒') . 'です。' . PH
 
 // Q4 条件分岐-1 if文
 $device = 'windows';
-if ($device === 'windows') {
-    echo '使用OSは、windowsです。' . PHP_EOL;
+
+if ($device === 'windows' || $device === 'mac') {
+    echo '使用OSは、' . $device . 'です。' . PHP_EOL;
 } else {
-    if ($device === 'mac') {
-        echo '使用OSは、macです。' . PHP_EOL;
-    } else {
-        echo 'どちらでもありません。' . PHP_EOL;
-    }
+    echo 'どちらでもありません。' . PHP_EOL;
 }
 
 // Q5 条件分岐-2 三項演算子
